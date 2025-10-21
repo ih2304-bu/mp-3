@@ -1,0 +1,81 @@
+import styled from "styled-components";
+
+const WorkTitle = styled.div`
+    text-align: center;
+`;
+
+const DatesAndLoc = styled.h4`
+    text-align: right;
+`;
+
+const ExperienceList = styled.ul`
+    margin: 20px 0;
+`;
+
+
+
+export default function Work() {
+    return(
+        <main>
+            <WorkTitle>
+                <h1>Work Experience</h1>
+                <p>My work experience is as follows:</p>
+            </WorkTitle>
+
+            <h2>Athens</h2>
+            <h3>CEO and Co-Founder</h3>
+            <DatesAndLoc>May 2025 -</DatesAndLoc>
+            <DatesAndLoc>Boston, MA</DatesAndLoc>
+            <br />
+            <br />
+            
+            <ExperienceList>
+                <li>Leading product development at Athens, a Delaware C-Corp AI education startup integrating course materials with flashcards,
+                    question walkthroughs, and interactive video tools.</li>
+                <li>Designing a modular, split-screen interface with a dockable feature set, enabling seamless navigation across notes, AI assistance,
+                    exams, and collaboration tools.</li>
+                <li>Building an AI workspace pipeline capable of parsing PDFs, generating flashcards, and supporting course-specific tasks through
+                    retrieval-augmented generation (RAG) and interactive tools.</li>
+                <li>Recruiting and managing a 20+ person cross-functional team, including AI/ML, UI/UX, outreach, and legal, to ship a full MVP and
+                    coordinate pilot university launches.</li>
+            </ExperienceList>
+            <br />
+            <br />
+
+            <h2>University of South Carolina: Mathematical Data Science REU</h2>
+            <h3>Artificial Intelligence Researcher</h3>
+            <DatesAndLoc>June 2025 - July 2025</DatesAndLoc>
+            <DatesAndLoc>Remote</DatesAndLoc>
+            <br />
+            <br />
+            
+            <ExperienceList>
+                <li>Architected a scalable, distributed inference pipeline using Ray, orchestrating multi-node Llama 3.1 inference across worker actors
+                    for fault-tolerant, high-throughput SayCan-style robotic planning.</li>
+                <li>Integrated Hugging Face Transformers & Accelerate, seamlessly loading Meta's Llama 3.1 (8B Instruct) and managing model
+                    weights via Hugging Face Hub for efficient quantized model execution.</li>
+                <li>Created a Flask backend with RESTful APIs to take natural-language goals and dispatch inference via Ray workers.</li>
+                <li>Built an interactive glassmorphic frontend, enabling users to submit prompts to visualize 5-step plans and affordance analysis.</li>
+                <li>Delivered an end-to-end, full-stack SayCan prototype, demonstrating scalable, LLM-driven robot planning—ideal for research
+                    showcases, educational applications, or autonomous systems proofs of concept.</li>
+            </ExperienceList>
+
+            <br />
+            <br />
+
+            <h2>Self Serve</h2>
+            <h3>Data Analytics & Machine Learning Engineer</h3>
+            <DatesAndLoc>Febuary 2025 - June 2025</DatesAndLoc>
+            <DatesAndLoc>Cambridge, MA</DatesAndLoc>
+            <br />
+            <br />
+            
+            <ExperienceList>
+                <li>Designing and implementing machine learning models using Python, linear algebra, and multivariable calculus to analyze user data,
+                    creating an effective AI-infused hospitality "front desk" service application.</li>
+                <li>Building scalable data pipelines with predictive analytics tools to enhance clients' operational efficiency.</li>
+                <li>Driving sales efforts by demonstrating the value of AI analytics to potential clients and fostering long-term relationships.</li>
+            </ExperienceList>
+        </main>
+    );
+}
